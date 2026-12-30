@@ -6,7 +6,7 @@ Experienced in system integrations, microservices, authentication services and s
 
 Outside of work, I enjoy learning new languages and playing chess.
 
-> "Nothing in the world can take the place of persistence." - Often attributed to Calvin Coolidge
+> "Nothing in the world can take the place of persistence."
 
 ### Let's connect
 
